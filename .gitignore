@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.adk/
+
+runtime/*
+!runtime/.gitkeep
+.env
+
+datasets/*
+!datasets/.gitkeep
